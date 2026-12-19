@@ -1,0 +1,11 @@
+---
+title: "Library Access in Chittenden County"
+---
+
+![Portion of central Chittenden County with libraries and distances maps.](images/homecard-library-chittenden.jpg)
+
+Most public libraries in and around Chittenden County, Vermont participate in the Homecard Library program, allowing residents with a card for one library to borrow books from another. This map, created for the GIS class I took at University of Vermont, uses a simple distance analysis to show how the library closest to a resident might not be the "home" library in their town but a reciprocal borrowing library in a neighboring one.
+
+View the [In-town library access map](https://arcg.is/1XymnO0) and the [Homecard library access map](https://arcg.is/0uq0Pi2) on ArcGIS Online.
+
+![Maps of distance from a town library vs. a hometown library.](images/chittenden-library-compare.png)

@@ -1,0 +1,19 @@
+---
+title: "J. Nick Faulk"
+subtitle: "Mapping, visualization, and librarianship"
+---
+
+::: {.project-intro}
+I’m a faculty librarian and GIS student in Northwest Vermont. I use maps, dashboards, and archival sources to investigate questions about access, place, and how people use information.
+:::
+
+[Explore my projects](projects.qmd){.btn .btn-primary} [About me](about.qmd){.btn .btn-outline-secondary}
+
+## Selected work
+
+- [A Geospatial History of the Champlain Parkway](projects/champlain-parkway.qmd): A 60 year project, explored temporally and spatially.
+- [Library Access in Chittenden County](projects/chittenden-library-access.qmd): Is the closest public library one you can borrow from?
+- [Uninsured in New England](projects/uninsured-new-england.qmd): How does a map’s legend change what we see about insurance coverage?
+- [Copper Celluloid](projects/copper-celluloid.qmd): An interactive guide to films set in Arizona, from real cities to fictional towns.
+
+This site was created with Quarto. Copyright J. Nick Faulk except where otherwise indicated.

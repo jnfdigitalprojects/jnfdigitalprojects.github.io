@@ -1,0 +1,11 @@
+---
+title: "Uninsured in New England"
+subtitle: "Comparing county rates with a shared legend and a Vermont benchmark"
+---
+![Portion of a map of a choropleth map of far northern New England.](images/uninsurance-rates-new-england.png)
+
+This layout depicts two maps showcasing the percentage of people uninsured within two household income brackets: $25,000-$49,999 and over $100,000, according to 2016 Census data. I imagined that this layout was being used by a Chittenden County, Vermont news organization, which informed some naming, labeling, and symbology choices. Through a diverging color palette with a break at 5.29% (the overall uninsured rate for Vermont in the Census data), this view draws emphasis to counties with unusually low or high rates of uninsurance in the income bracket.
+
+I created this map layout in ArcGIS Pro as part of an assignment in Penn State's GEOG 486 class in Fall 2026.
+
+![Choropleth maps comparing the uninsurance rates in New England in 25K-49K income households (higher rates) vs. 100K+ income households (lower rates).](images/full-uninsurance-rates-new-england.png)

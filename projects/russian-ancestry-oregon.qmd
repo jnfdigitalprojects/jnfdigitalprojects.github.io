@@ -1,0 +1,9 @@
+---
+title: "Russian Ancestry in Oregon Counties"
+subtitle: "Comparing population shares and uncertainty in Tableau"
+---
+![Oregon county map and comparison plots showing Russian ancestry estimates and their margins of error.](images/russian-ancestry.png){.cover fig-alt="Map of Oregon counties, a ranked comparison, and a scatterplot that pairs county estimates with margins of error."}
+
+I built this dashboard to compare the share of residents reporting Russian ancestry across Oregon counties on the 2024 American Community Survey five-year estimates. The dashboard provides several ways of understanding the results, including visualizing the margin of error in the survey for each county and optional filtering to focus analysis on a particular metropolitan area.
+
+[Open the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/joseph.faulk/viz/RussianAncestryinOregonCounties/ShareofOregonPopulationwithRussianAncestry){.btn .btn-primary}

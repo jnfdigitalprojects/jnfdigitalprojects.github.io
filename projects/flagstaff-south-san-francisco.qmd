@@ -1,0 +1,10 @@
+---
+title: "South San Francisco Street in 1948"
+subtitle: "A historical mapping project in Flagstaff, Arizona"
+---
+
+![Portion of South San Francisco](images/south-san-fran-3d.jpg)
+
+This project is representative of a geodatabase I built in ArcGIS reconstructing the Southside neighborhoods of Flagstaff in 1948 using sources including Sanborn Map sheets available through the [Library of Congress](https://www.loc.gov/collections/sanborn-maps/) and a telephone book and city directory from the [Arizona Memory Project](https://azmemory.azlibrary.gov/).
+
+![3D recreations of buildings on and near South San Francisco Street in Flagstaff in 1948. Several buildings are labeled lodging on the north edge of the map, while bars and restaurants are more common on the central and southern stretches.](images/full-map-south-san-fran-3d.jpg)

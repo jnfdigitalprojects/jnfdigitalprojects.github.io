@@ -1,0 +1,17 @@
+project:
+  type: website
+
+website:
+  title: "J. Nick Faulk"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    css: portfolio-review.css

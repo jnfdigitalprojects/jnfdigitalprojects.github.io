@@ -1,0 +1,8 @@
+---
+title: "Visualizing Champlain College's Collaborative Publication Output"
+---
+
+![Network graph showing several connected Champlain authors and several independent nodes](images/network-graph.png)
+After collecting bibliometric metadata on publications from Champlain College-affiliated authors, I used Gephi to visualize co-authorship in the Champlain College community. Co-authors affiliated with Champlain (faculty, staff, or student) were all eligible for inclusion at the time of publication. Those who have written articles together are linked, and each colored cluster of nodes represents a co-authorship community. The graph shows co-authorship clusters alongside authors with no co-authorship links in this dataset. The larger an author's node, the more publications they have in my dataset (even if some or all of those are solo publications). The graph covers publications including articles, conference papers, and book chapters written or co-written by current or former Champlain College employees and published through 2023. 
+
+[Explore the Champlain College Bibliometrics Graph on Retina](https://ouestware.gitlab.io/retina/beta/#/graph/?url=https%3A%2F%2Fgist.githubusercontent.com%2Fjnfaulk%2F1bb88d7bb8df2e042e5525a4ee0174ae%2Fraw%2Fadb1d1615261304af9363d332d74c4f9b31faacb%2Fnetwork-fa9a96a8-d39.gexf&lt=1.174)

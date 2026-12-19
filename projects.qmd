@@ -1,0 +1,86 @@
+---
+title: "Projects"
+---
+
+Maps, visualizations, and research projects from my work in GIS and librarianship.
+
+## Geospatial projects
+
+::: {.project-grid}
+::: {.project-card}
+<img src="projects/images/uninsurance-rates-new-england.png" alt="Partial choropleth map of uninsurance rates" loading="lazy">
+
+### [Uninsured in New England](projects/uninsured-new-england.qmd)
+
+How common legends, benchmarks, and classification choices change the story a map tells.
+:::
+
+::: {.project-card}
+<img src="projects/images/homecard-library-chittenden.png" alt="Homecard borrowing distance map" loading="lazy">
+
+### [Library Access in Chittenden County](projects/chittenden-library-access.qmd)
+
+How public library borrowing rules change what “closest” means.
+:::
+
+::: {.project-card}
+<img src="projects/images/south-san-fran-3d.jpg" alt="3D map of part of Flagstaff" loading="lazy">
+
+### [South San Francisco Street in 1948](projects/flagstaff-south-san-francisco.qmd)
+
+A building-by-building reconstruction of a Flagstaff street using maps and directories.
+:::
+
+::: {.project-card}
+<img src="projects/images/parkway-swipebox.png" alt="Swipebox comparing parkway images" loading="lazy">
+
+### [A Geospatial History of the Champlain Parkway](projects/champlain-parkway.qmd)
+
+A StoryMap focusing on three eras of attempts to build the Champlain Parkway in Vermont: the 1960s, the 1980s, and the 2020s. 
+:::
+
+::: {.project-card}
+<img src="projects/images/summer-base-map.png" alt="A Coastal Region on a Base Map" loading="lazy">
+
+### [A Summer’s Tale–Inspired Base Map](projects/summers-tale.qmd)
+
+A base map designed using ArcGIS's Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer's 1996 film A Summer's Tale (Conte d’été),
+:::
+:::
+
+
+## Other projects
+
+::: {.project-grid}
+::: {.project-card}
+<img src="projects/images/copper-celluloid.png" alt="Copper Celluloid dashboard" loading="lazy">
+
+### [Copper Celluloid: Films Set in Arizona](projects/copper-celluloid.qmd)
+
+An interactive filmography organized around real and fictional Arizona settings.
+:::
+
+::: {.project-card}
+<img src="projects/images/instruction-research.png" alt="Atwood library services dashboard" loading="lazy">
+
+### [Library Instruction & Research Dashboard](projects/instruction-research-dashboard.qmd)
+
+An at-a-glance view of demand for library services over a semester.
+:::
+
+::: {.project-card}
+<img src="projects/images/russian-ancestry.png" alt="Oregon ancestry dashboard" loading="lazy">
+
+### [Russian Ancestry in Oregon Counties](projects/russian-ancestry-oregon.qmd)
+
+A county comparison that shows estimates and uncertainty together.
+:::
+
+::: {.project-card}
+<img src="projects/images/network-graph.png" alt="Social network graph" loading="lazy">
+
+### [Visualizing Champlain College’s Collaborative Publication Output](projects/bibliometric-network.qmd)
+
+A Gephi-created social network graph showing Champlain College-affiliated co-authors.
+:::
+:::

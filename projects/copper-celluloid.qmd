@@ -1,0 +1,10 @@
+---
+title: "Copper Celluloid: Films Set in Arizona"
+subtitle: "An interactive film geography in Tableau"
+---
+
+![The films list, selected-film details, and map of Arizona settings used to filter the list.](images/copper-celluloid.png){.cover fig-alt="A Tableau dashboard with a film list, selected-film details, and a map of Arizona locations."}
+
+Arizona is a popular setting in film, but that setting is often a fictional town. This dashboard encourages exploration of the range of cinematic depictions of Arizona. Fictional locations were linked to real Arizona towns so that they could be incorporated onto the map.
+
+[Open the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/joseph.faulk/viz/ArizonaMovies/CopperCelluloidFilmsSetinArizona){.btn .btn-primary}

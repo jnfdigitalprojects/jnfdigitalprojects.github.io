@@ -1,0 +1,37 @@
+---
+title: "About J. Nick Faulk"
+---
+
+## Academic Background
+
+- Postbacc. Certificate, Geographic Information Systems, Penn State World Campus (in-progress)
+- Undergraduate Certificate of Completion, Software Development, Champlain College
+- Master of Arts (MA), Information Resources and Library Science, The University of Arizona
+- Bachelor of Arts (BA), English with Liberal Studies Honors, Northern Arizona University
+
+
+## Professional Background
+
+- Champlain College Library, 2016-Present
+    - Current Title: Associate Professor and Faculty Librarian, Head of Information &amp; Digital Literacy
+
+
+## Additional Credentials
+
+- Introduction to GIS (badged, non-credit bearing course), University of Vermont Professional and Continuing Education, 2026
+- Certified Tableau Desktop Foundations, Salesforce, 2025
+
+
+## Publications
+
+Faulk, N. & Crist, E. (2020, April). A mixed-methods study of library communication with online students and faculty members. College and Research Libraries. 81(3), 361-377. https://doi.org/10.5860/crl.81.3.361
+
+Faulk, N. & Carbery, A. (2019). Using motivation theory and research when teaching information literacy online. In S. Steiner & M. Rigby (Eds.) Motivating students on a time budget: Pedagogical frames and lesson plans for in-person and online information literacy instruction. Chicago: ACRL Press.
+
+Faulk, N. (2018). Bringing scale and structure to the online information literacy program. Journal of Library and Information Services in Distance Learning, 12(3-4), 198-208. https://doi.org/10.1080/1533290X.2018.1498633
+
+Faulk, N. (2018, April). “What faculty have to say about library outreach.” College and Research Libraries News, 193-196.
+
+
+
+[See my projects](projects.qmd)

@@ -1,0 +1,8 @@
+---
+title: "A Summer’s Tale–inspired Base Map"
+---
+
+![Screenshot of a Coastal Region of a Base Map](images/summer-base-map.png)
+Designed using ArcGIS's Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer's 1996 film A Summer's Tale (Conte d’été), this map evokes the French watercolor movie poster at small scales and the color palette and design of the film itself (especially recent restorations) at a large scale.
+
+[View the A Summer’s Tale–inspired Base Map on ArcGIS Online](https://www.arcgis.com/home/item.html?id=22b7305595374ae0b5fc6045fdf719bc#overview)

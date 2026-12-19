@@ -1,0 +1,10 @@
+---
+title: "2.8 Miles in 60 Years: A Geospatial History of the Champlain Parkway"
+---
+
+![Screenshot of Swipebox Comparing Parkway Area in 1980s and 2010s](images/parkway-swipebox.png)
+The Champlain Parkway opened its final leg in June 2026, connecting the western terminus of I-189 through part of the South End of Burlington, Vermont, ultimately ending at Lakeside Avenue. But this short stretch of road was first envisioned in the 1960s, part of an ambitious belt line project serving a different Burlington, a different South End, and different ideas about what mattered in a transportation project. This StoryMap examines key spatial characteristics of the road project itself, one that stopped and started and stalled and evolved through the decades, ultimately shortening in distance and shrinking in scale. To do so, it also documents a changing neighborhood and changing community perspectives.
+
+The StoryMap focuses on three eras: the 1960s, the 1980s, and the 2020s. The road had a different name in each era: the Burlington Belt Line, the Southern Connector, and the Champlain Parkway, respectively. Before opening its final stretch in June 2026, it spent decades first as an idea, then as a partially completed but unopened stretch of pavement.
+
+[View 2.8 Miles in 60 Years: A Geospatial History of the Champlain Parkway as an ArcGIS StoryMap](https://storymaps.arcgis.com/stories/b0f6268212ca4496abcb4e43b814d32c)
