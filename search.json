@@ -1,0 +1,135 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Maps, visualizations, and research projects from my work in GIS and librarianship."
+  },
+  {
+    "objectID": "projects.html#geospatial-projects",
+    "href": "projects.html#geospatial-projects",
+    "title": "Projects",
+    "section": "Geospatial projects",
+    "text": "Geospatial projects\n\n\n\n\nUninsured in New England\nHow common legends, benchmarks, and classification choices change the story a map tells.\n\n\n\n\n\nLibrary Access in Chittenden County\nHow public library borrowing rules change what “closest” means.\n\n\n\n\n\nSouth San Francisco Street in 1948\nA building-by-building reconstruction of a Flagstaff street using maps and directories.\n\n\n\n\n\nA Geospatial History of the Champlain Parkway\nA StoryMap focusing on three eras of attempts to build the Champlain Parkway in Vermont: the 1960s, the 1980s, and the 2020s.\n\n\n\n\n\nA Summer’s Tale–Inspired Base Map\nA base map designed using ArcGIS’s Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer’s 1996 film A Summer’s Tale (Conte d’été),"
+  },
+  {
+    "objectID": "projects.html#other-projects",
+    "href": "projects.html#other-projects",
+    "title": "Projects",
+    "section": "Other projects",
+    "text": "Other projects\n\n\n\n\nCopper Celluloid: Films Set in Arizona\nAn interactive filmography organized around real and fictional Arizona settings.\n\n\n\n\n\nLibrary Instruction & Research Dashboard\nAn at-a-glance view of demand for library services over a semester.\n\n\n\n\n\nRussian Ancestry in Oregon Counties\nA county comparison that shows estimates and uncertainty together.\n\n\n\n\n\nVisualizing Champlain College’s Collaborative Publication Output\nA Gephi-created social network graph showing Champlain College-affiliated co-authors."
+  },
+  {
+    "objectID": "projects/summers-tale.html",
+    "href": "projects/summers-tale.html",
+    "title": "A Summer’s Tale–inspired Base Map",
+    "section": "",
+    "text": "Designed using ArcGIS’s Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer’s 1996 film A Summer’s Tale (Conte d’été), this map evokes the French watercolor movie poster at small scales and the color palette and design of the film itself (especially recent restorations) at a large scale.\nView the A Summer’s Tale–inspired Base Map on ArcGIS Online"
+  },
+  {
+    "objectID": "projects/instruction-research-dashboard.html",
+    "href": "projects/instruction-research-dashboard.html",
+    "title": "Library Instruction & Research Dashboard",
+    "section": "",
+    "text": "Atwood dashboard showing monthly students served, time-of-day shares and a weekly chart of instructional and research services.\n\n\nFor a Tableau class on Coursera, I developed a dashboard for reporting the kinds of library instruction and research help data I collect and manage in my work as a librarian (though the library depicted here is fictional and the data synthetic). The dashboard allows stakeholders to set programmatic goals and customizable KPIs, filter by critical factors, and compare instruction and appointment data across time.\nOpen the interactive dashboard on Tableau Public"
+  },
+  {
+    "objectID": "projects/copper-celluloid.html",
+    "href": "projects/copper-celluloid.html",
+    "title": "Copper Celluloid: Films Set in Arizona",
+    "section": "",
+    "text": "The films list, selected-film details, and map of Arizona settings used to filter the list.\n\n\nArizona is a popular setting in film, but that setting is often a fictional town. This dashboard encourages exploration of the range of cinematic depictions of Arizona. Fictional locations were linked to real Arizona towns so that they could be incorporated onto the map.\nOpen the interactive dashboard on Tableau Public"
+  },
+  {
+    "objectID": "projects/champlain-parkway.html",
+    "href": "projects/champlain-parkway.html",
+    "title": "2.8 Miles in 60 Years: A Geospatial History of the Champlain Parkway",
+    "section": "",
+    "text": "The Champlain Parkway opened its final leg in June 2026, connecting the western terminus of I-189 through part of the South End of Burlington, Vermont, ultimately ending at Lakeside Avenue. But this short stretch of road was first envisioned in the 1960s, part of an ambitious belt line project serving a different Burlington, a different South End, and different ideas about what mattered in a transportation project. This StoryMap examines key spatial characteristics of the road project itself, one that stopped and started and stalled and evolved through the decades, ultimately shortening in distance and shrinking in scale. To do so, it also documents a changing neighborhood and changing community perspectives.\nThe StoryMap focuses on three eras: the 1960s, the 1980s, and the 2020s. The road had a different name in each era: the Burlington Belt Line, the Southern Connector, and the Champlain Parkway, respectively. Before opening its final stretch in June 2026, it spent decades first as an idea, then as a partially completed but unopened stretch of pavement.\nView 2.8 Miles in 60 Years: A Geospatial History of the Champlain Parkway as an ArcGIS StoryMap"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "J. Nick Faulk",
+    "section": "",
+    "text": "I’m a faculty librarian and GIS student in Northwest Vermont. I use maps, dashboards, and archival sources to investigate questions about access, place, and how people use information.\nExplore my projects About me"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "J. Nick Faulk",
+    "section": "Selected work",
+    "text": "Selected work\n\nA Geospatial History of the Champlain Parkway: A 60 year project, explored temporally and spatially.\nLibrary Access in Chittenden County: Is the closest public library one you can borrow from?\nUninsured in New England: How does a map’s legend change what we see about insurance coverage?\nCopper Celluloid: An interactive guide to films set in Arizona, from real cities to fictional towns.\n\nThis site was created with Quarto. Copyright J. Nick Faulk except where otherwise indicated."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About J. Nick Faulk",
+    "section": "",
+    "text": "Postbacc. Certificate, Geographic Information Systems, Penn State World Campus (in-progress)\nUndergraduate Certificate of Completion, Software Development, Champlain College\nMaster of Arts (MA), Information Resources and Library Science, The University of Arizona\nBachelor of Arts (BA), English with Liberal Studies Honors, Northern Arizona University"
+  },
+  {
+    "objectID": "about.html#academic-background",
+    "href": "about.html#academic-background",
+    "title": "About J. Nick Faulk",
+    "section": "",
+    "text": "Postbacc. Certificate, Geographic Information Systems, Penn State World Campus (in-progress)\nUndergraduate Certificate of Completion, Software Development, Champlain College\nMaster of Arts (MA), Information Resources and Library Science, The University of Arizona\nBachelor of Arts (BA), English with Liberal Studies Honors, Northern Arizona University"
+  },
+  {
+    "objectID": "about.html#professional-background",
+    "href": "about.html#professional-background",
+    "title": "About J. Nick Faulk",
+    "section": "Professional Background",
+    "text": "Professional Background\n\nChamplain College Library, 2016-Present\n\nCurrent Title: Associate Professor and Faculty Librarian, Head of Information & Digital Literacy"
+  },
+  {
+    "objectID": "about.html#additional-credentials",
+    "href": "about.html#additional-credentials",
+    "title": "About J. Nick Faulk",
+    "section": "Additional Credentials",
+    "text": "Additional Credentials\n\nIntroduction to GIS (badged, non-credit bearing course), University of Vermont Professional and Continuing Education, 2026\nCertified Tableau Desktop Foundations, Salesforce, 2025"
+  },
+  {
+    "objectID": "about.html#publications",
+    "href": "about.html#publications",
+    "title": "About J. Nick Faulk",
+    "section": "Publications",
+    "text": "Publications\nFaulk, N. & Crist, E. (2020, April). A mixed-methods study of library communication with online students and faculty members. College and Research Libraries. 81(3), 361-377. https://doi.org/10.5860/crl.81.3.361\nFaulk, N. & Carbery, A. (2019). Using motivation theory and research when teaching information literacy online. In S. Steiner & M. Rigby (Eds.) Motivating students on a time budget: Pedagogical frames and lesson plans for in-person and online information literacy instruction. Chicago: ACRL Press.\nFaulk, N. (2018). Bringing scale and structure to the online information literacy program. Journal of Library and Information Services in Distance Learning, 12(3-4), 198-208. https://doi.org/10.1080/1533290X.2018.1498633\nFaulk, N. (2018, April). “What faculty have to say about library outreach.” College and Research Libraries News, 193-196.\nSee my projects"
+  },
+  {
+    "objectID": "projects/bibliometric-network.html",
+    "href": "projects/bibliometric-network.html",
+    "title": "Visualizing Champlain College’s Collaborative Publication Output",
+    "section": "",
+    "text": "After collecting bibliometric metadata on publications from Champlain College-affiliated authors, I used Gephi to visualize co-authorship in the Champlain College community. Co-authors affiliated with Champlain (faculty, staff, or student) were all eligible for inclusion at the time of publication. Those who have written articles together are linked, and each colored cluster of nodes represents a co-authorship community. The graph shows co-authorship clusters alongside authors with no co-authorship links in this dataset. The larger an author’s node, the more publications they have in my dataset (even if some or all of those are solo publications). The graph covers publications including articles, conference papers, and book chapters written or co-written by current or former Champlain College employees and published through 2023.\nExplore the Champlain College Bibliometrics Graph on Retina"
+  },
+  {
+    "objectID": "projects/chittenden-library-access.html",
+    "href": "projects/chittenden-library-access.html",
+    "title": "Library Access in Chittenden County",
+    "section": "",
+    "text": "Portion of central Chittenden County with libraries and distances maps.\n\n\nMost public libraries in and around Chittenden County, Vermont participate in the Homecard Library program, allowing residents with a card for one library to borrow books from another. This map, created for the GIS class I took at University of Vermont, uses a simple distance analysis to show how the library closest to a resident might not be the “home” library in their town but a reciprocal borrowing library in a neighboring one.\nView the In-town library access map and the Homecard library access map on ArcGIS Online.\n\n\n\nMaps of distance from a town library vs. a hometown library."
+  },
+  {
+    "objectID": "projects/flagstaff-south-san-francisco.html",
+    "href": "projects/flagstaff-south-san-francisco.html",
+    "title": "South San Francisco Street in 1948",
+    "section": "",
+    "text": "Portion of South San Francisco\n\n\nThis project is representative of a geodatabase I built in ArcGIS reconstructing the Southside neighborhoods of Flagstaff in 1948 using sources including Sanborn Map sheets available through the Library of Congress and a telephone book and city directory from the Arizona Memory Project.\n\n\n\n3D recreations of buildings on and near South San Francisco Street in Flagstaff in 1948. Several buildings are labeled lodging on the north edge of the map, while bars and restaurants are more common on the central and southern stretches."
+  },
+  {
+    "objectID": "projects/russian-ancestry-oregon.html",
+    "href": "projects/russian-ancestry-oregon.html",
+    "title": "Russian Ancestry in Oregon Counties",
+    "section": "",
+    "text": "Oregon county map and comparison plots showing Russian ancestry estimates and their margins of error.\n\n\nI built this dashboard to compare the share of residents reporting Russian ancestry across Oregon counties on the 2024 American Community Survey five-year estimates. The dashboard provides several ways of understanding the results, including visualizing the margin of error in the survey for each county and optional filtering to focus analysis on a particular metropolitan area.\nOpen the interactive dashboard on Tableau Public"
+  },
+  {
+    "objectID": "projects/uninsured-new-england.html",
+    "href": "projects/uninsured-new-england.html",
+    "title": "Uninsured in New England",
+    "section": "",
+    "text": "Portion of a map of a choropleth map of far northern New England.\n\n\nThis layout depicts two maps showcasing the percentage of people uninsured within two household income brackets: $25,000-$49,999 and over $100,000, according to 2016 Census data. I imagined that this layout was being used by a Chittenden County, Vermont news organization, which informed some naming, labeling, and symbology choices. Through a diverging color palette with a break at 5.29% (the overall uninsured rate for Vermont in the Census data), this view draws emphasis to counties with unusually low or high rates of uninsurance in the income bracket.\nI created this map layout in ArcGIS Pro as part of an assignment in Penn State’s GEOG 486 class in Fall 2026.\n\n\n\nChoropleth maps comparing the uninsurance rates in New England in 25K-49K income households (higher rates) vs. 100K+ income households (lower rates)."
+  }
+]
