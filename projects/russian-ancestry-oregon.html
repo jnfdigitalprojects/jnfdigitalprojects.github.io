@@ -149,7 +149,7 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Oregon county map and comparison plots showing Russian ancestry estimates and their margins of error.</figcaption>
 </figure>
 </div>
-<p>I built this dashboard to compare the share of residents reporting Russian ancestry across Oregon counties on the 2024 American Community Survey five-year estimates. The dashboard provides several ways of understanding the results, including visualizing the margin of error in the survey for each county and optional filtering to focus analysis on a particular metropolitan area.</p>
+<p>I built this dashboard to compare the share of residents reporting Russian ancestry across Oregon counties using the 2024 American Community Survey five-year estimates. The dashboard provides several ways of understanding the results, including visualizing each county estimate’s margin of error and optional filtering to focus analysis on a particular metropolitan area.</p>
 <p><a href="https://public.tableau.com/app/profile/joseph.faulk/viz/RussianAncestryinOregonCounties/ShareofOregonPopulationwithRussianAncestry" class="btn btn-primary">Open the interactive dashboard on Tableau Public</a></p>
 
 
@@ -228,7 +228,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/jnfdigitalprojects\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

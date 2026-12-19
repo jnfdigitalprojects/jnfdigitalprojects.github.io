@@ -150,7 +150,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="selected-work" class="level2">
 <h2 class="anchored" data-anchor-id="selected-work">Selected work</h2>
 <ul>
-<li><a href="./projects/champlain-parkway.html">A Geospatial History of the Champlain Parkway</a>: A 60 year project, explored temporally and spatially.</li>
+<li><a href="./projects/champlain-parkway.html">A Geospatial History of the Champlain Parkway</a>: A 60-year project, explored temporally and spatially.</li>
 <li><a href="./projects/chittenden-library-access.html">Library Access in Chittenden County</a>: Is the closest public library one you can borrow from?</li>
 <li><a href="./projects/uninsured-new-england.html">Uninsured in New England</a>: How does a map’s legend change what we see about insurance coverage?</li>
 <li><a href="./projects/copper-celluloid.html">Copper Celluloid</a>: An interactive guide to films set in Arizona, from real cities to fictional towns.</li>
@@ -234,7 +234,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/jnfdigitalprojects\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

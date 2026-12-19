@@ -143,7 +143,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><img src="images/summer-base-map.png" class="img-fluid" alt="Screenshot of a Coastal Region of a Base Map"> Designed using ArcGIS’s Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer’s 1996 film A Summer’s Tale (Conte d’été), this map evokes the French watercolor movie poster at small scales and the color palette and design of the film itself (especially recent restorations) at a large scale.</p>
-<p><a href="https://www.arcgis.com/home/item.html?id=22b7305595374ae0b5fc6045fdf719bc#overview">View the A Summer’s Tale–inspired Base Map on ArcGIS Online</a></p>
+<p><a href="https://www.arcgis.com/home/item.html?id=22b7305595374ae0b5fc6045fdf719bc#overview">View the base map on ArcGIS Online</a></p>
 
 
 
@@ -221,7 +221,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/jnfdigitalprojects\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

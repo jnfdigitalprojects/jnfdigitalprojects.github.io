@@ -25,7 +25,7 @@
     "href": "projects/summers-tale.html",
     "title": "A Summer’s Tale–inspired Base Map",
     "section": "",
-    "text": "Designed using ArcGIS’s Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer’s 1996 film A Summer’s Tale (Conte d’été), this map evokes the French watercolor movie poster at small scales and the color palette and design of the film itself (especially recent restorations) at a large scale.\nView the A Summer’s Tale–inspired Base Map on ArcGIS Online"
+    "text": "Designed using ArcGIS’s Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer’s 1996 film A Summer’s Tale (Conte d’été), this map evokes the French watercolor movie poster at small scales and the color palette and design of the film itself (especially recent restorations) at a large scale.\nView the base map on ArcGIS Online"
   },
   {
     "objectID": "projects/instruction-research-dashboard.html",
@@ -46,7 +46,7 @@
     "href": "projects/champlain-parkway.html",
     "title": "2.8 Miles in 60 Years: A Geospatial History of the Champlain Parkway",
     "section": "",
-    "text": "The Champlain Parkway opened its final leg in June 2026, connecting the western terminus of I-189 through part of the South End of Burlington, Vermont, ultimately ending at Lakeside Avenue. But this short stretch of road was first envisioned in the 1960s, part of an ambitious belt line project serving a different Burlington, a different South End, and different ideas about what mattered in a transportation project. This StoryMap examines key spatial characteristics of the road project itself, one that stopped and started and stalled and evolved through the decades, ultimately shortening in distance and shrinking in scale. To do so, it also documents a changing neighborhood and changing community perspectives.\nThe StoryMap focuses on three eras: the 1960s, the 1980s, and the 2020s. The road had a different name in each era: the Burlington Belt Line, the Southern Connector, and the Champlain Parkway, respectively. Before opening its final stretch in June 2026, it spent decades first as an idea, then as a partially completed but unopened stretch of pavement.\nView 2.8 Miles in 60 Years: A Geospatial History of the Champlain Parkway as an ArcGIS StoryMap"
+    "text": "Screenshot of Swipebox Comparing Parkway Area in 1980s and 2010s\n\n\nThe Champlain Parkway opened its final leg in June 2026, connecting the western terminus of I-189 through part of the South End of Burlington, Vermont, ultimately ending at Lakeside Avenue. But this short stretch of road was first envisioned in the 1960s, part of an ambitious belt line project serving a different Burlington, a different South End, and different ideas about what mattered in a transportation project. This StoryMap examines key spatial characteristics of the road project itself, one that stopped and started and stalled and evolved through the decades, ultimately shortening in distance and shrinking in scale. To do so, it also documents a changing neighborhood and changing community perspectives.\nThe StoryMap focuses on three eras: the 1960s, the 1980s, and the 2020s. The road had a different name in each era: the Burlington Belt Line, the Southern Connector, and the Champlain Parkway, respectively. Before opening its final stretch in June 2026, it spent decades first as an idea, then as a partially completed but unopened stretch of pavement.\nView 2.8 Miles in 60 Years: A Geospatial History of the Champlain Parkway as an ArcGIS StoryMap"
   },
   {
     "objectID": "index.html",
@@ -60,7 +60,7 @@
     "href": "index.html#selected-work",
     "title": "J. Nick Faulk",
     "section": "Selected work",
-    "text": "Selected work\n\nA Geospatial History of the Champlain Parkway: A 60 year project, explored temporally and spatially.\nLibrary Access in Chittenden County: Is the closest public library one you can borrow from?\nUninsured in New England: How does a map’s legend change what we see about insurance coverage?\nCopper Celluloid: An interactive guide to films set in Arizona, from real cities to fictional towns.\n\nThis site was created with Quarto. Copyright J. Nick Faulk except where otherwise indicated."
+    "text": "Selected work\n\nA Geospatial History of the Champlain Parkway: A 60-year project, explored temporally and spatially.\nLibrary Access in Chittenden County: Is the closest public library one you can borrow from?\nUninsured in New England: How does a map’s legend change what we see about insurance coverage?\nCopper Celluloid: An interactive guide to films set in Arizona, from real cities to fictional towns.\n\nThis site was created with Quarto. Copyright J. Nick Faulk except where otherwise indicated."
   },
   {
     "objectID": "about.html",
@@ -102,14 +102,14 @@
     "href": "projects/bibliometric-network.html",
     "title": "Visualizing Champlain College’s Collaborative Publication Output",
     "section": "",
-    "text": "After collecting bibliometric metadata on publications from Champlain College-affiliated authors, I used Gephi to visualize co-authorship in the Champlain College community. Co-authors affiliated with Champlain (faculty, staff, or student) were all eligible for inclusion at the time of publication. Those who have written articles together are linked, and each colored cluster of nodes represents a co-authorship community. The graph shows co-authorship clusters alongside authors with no co-authorship links in this dataset. The larger an author’s node, the more publications they have in my dataset (even if some or all of those are solo publications). The graph covers publications including articles, conference papers, and book chapters written or co-written by current or former Champlain College employees and published through 2023.\nExplore the Champlain College Bibliometrics Graph on Retina"
+    "text": "Network graph showing several connected Champlain authors and several independent nodes\n\n\nAfter collecting bibliometric metadata on publications from Champlain College-affiliated authors, I used Gephi to visualize co-authorship in the Champlain College community. Co-authors affiliated with Champlain (past and present faculty, staff, or student) were all eligible for inclusion. Those who have written articles together are linked, and each colored cluster of nodes represents a co-authorship community. The graph shows co-authorship clusters alongside authors with no co-authorship links in this dataset. The larger an author’s node, the more publications they have in my dataset (even if some or all of those are solo publications). The graph covers publications including articles, conference papers, and book chapters written or co-written by current or former Champlain College affiliates and published through 2023.\nExplore the Champlain College Bibliometrics Graph on Retina"
   },
   {
     "objectID": "projects/chittenden-library-access.html",
     "href": "projects/chittenden-library-access.html",
     "title": "Library Access in Chittenden County",
     "section": "",
-    "text": "Portion of central Chittenden County with libraries and distances maps.\n\n\nMost public libraries in and around Chittenden County, Vermont participate in the Homecard Library program, allowing residents with a card for one library to borrow books from another. This map, created for the GIS class I took at University of Vermont, uses a simple distance analysis to show how the library closest to a resident might not be the “home” library in their town but a reciprocal borrowing library in a neighboring one.\nView the In-town library access map and the Homecard library access map on ArcGIS Online.\n\n\n\nMaps of distance from a town library vs. a hometown library."
+    "text": "Portion of central Chittenden County with libraries and distances maps.\n\n\nMost public libraries in and around Chittenden County, Vermont participate in the Homecard Library program, allowing residents with a card for one library to borrow books from another. This map, created for the GIS class I took at University of Vermont, uses a simple distance analysis to show how the library closest to a resident might not be the “home” library in their town but a reciprocal borrowing library in a neighboring one.\nView the In-town library access map and the Homecard library access map on ArcGIS Online.\n\n\n\nMaps of distance from a town library vs. a Homecard library."
   },
   {
     "objectID": "projects/flagstaff-south-san-francisco.html",
@@ -123,7 +123,7 @@
     "href": "projects/russian-ancestry-oregon.html",
     "title": "Russian Ancestry in Oregon Counties",
     "section": "",
-    "text": "Oregon county map and comparison plots showing Russian ancestry estimates and their margins of error.\n\n\nI built this dashboard to compare the share of residents reporting Russian ancestry across Oregon counties on the 2024 American Community Survey five-year estimates. The dashboard provides several ways of understanding the results, including visualizing the margin of error in the survey for each county and optional filtering to focus analysis on a particular metropolitan area.\nOpen the interactive dashboard on Tableau Public"
+    "text": "Oregon county map and comparison plots showing Russian ancestry estimates and their margins of error.\n\n\nI built this dashboard to compare the share of residents reporting Russian ancestry across Oregon counties using the 2024 American Community Survey five-year estimates. The dashboard provides several ways of understanding the results, including visualizing each county estimate’s margin of error and optional filtering to focus analysis on a particular metropolitan area.\nOpen the interactive dashboard on Tableau Public"
   },
   {
     "objectID": "projects/uninsured-new-england.html",
