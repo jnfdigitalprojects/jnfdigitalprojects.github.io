@@ -1,6 +1,6 @@
 ---
 title: "Library Instruction & Research Dashboard"
-subtitle: "Tracking service activity over a semester in Tableau"
+subtitle: "Tracking service activity over several months in Tableau"
 ---
 
 ![Atwood dashboard showing monthly students served, time-of-day shares and a weekly chart of instructional and research services.](images/instruction-research.png){.cover fig-alt="Three Tableau views: monthly totals against a goal, time-of-day shares against a benchmark, and weekly instruction and research activity."}
