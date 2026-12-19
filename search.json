@@ -11,14 +11,14 @@
     "href": "projects.html#geospatial-projects",
     "title": "Projects",
     "section": "Geospatial projects",
-    "text": "Geospatial projects\n\n\n\n\nUninsured in New England\nHow common legends, benchmarks, and classification choices change the story a map tells.\n\n\n\n\n\nLibrary Access in Chittenden County\nHow public library borrowing rules change what “closest” means.\n\n\n\n\n\nSouth San Francisco Street in 1948\nA building-by-building reconstruction of a Flagstaff street using maps and directories.\n\n\n\n\n\nA Geospatial History of the Champlain Parkway\nA StoryMap focusing on three eras of attempts to build the Champlain Parkway in Vermont: the 1960s, the 1980s, and the 2020s.\n\n\n\n\n\nA Summer’s Tale–Inspired Base Map\nA base map designed using ArcGIS’s Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer’s 1996 film A Summer’s Tale (Conte d’été),"
+    "text": "Geospatial projects\n\n\n\n\nUninsured in New England\nHow uninsurance rates vary by location and income.\n\n\n\n\n\nLibrary Access in Chittenden County\nHow public library borrowing rules change what “closest” means.\n\n\n\n\n\nSouth San Francisco Street in 1948\nA building-by-building reconstruction of a Flagstaff street using maps and directories.\n\n\n\n\n\nA Geospatial History of the Champlain Parkway\nA StoryMap focusing on three eras of attempts to build the Champlain Parkway in Vermont: the 1960s, the 1980s, and the 2020s.\n\n\n\n\n\nA Summer’s Tale–Inspired Base Map\nA base map designed using ArcGIS’s Vector Tile Style Editor (VTSE) and inspired by Éric Rohmer’s 1996 film A Summer’s Tale (Conte d’été)."
   },
   {
     "objectID": "projects.html#other-projects",
     "href": "projects.html#other-projects",
     "title": "Projects",
     "section": "Other projects",
-    "text": "Other projects\n\n\n\n\nCopper Celluloid: Films Set in Arizona\nAn interactive filmography organized around real and fictional Arizona settings.\n\n\n\n\n\nLibrary Instruction & Research Dashboard\nAn at-a-glance view of demand for library services over a semester.\n\n\n\n\n\nRussian Ancestry in Oregon Counties\nA county comparison that shows estimates and uncertainty together.\n\n\n\n\n\nVisualizing Champlain College’s Collaborative Publication Output\nA Gephi-created social network graph showing Champlain College-affiliated co-authors."
+    "text": "Other projects\n\n\n\n\nCopper Celluloid: Films Set in Arizona\nAn interactive filmography organized around real and fictional Arizona settings.\n\n\n\n\n\nLibrary Instruction & Research Dashboard\nAn at-a-glance view of demand for library services over several months.\n\n\n\n\n\nRussian Ancestry in Oregon Counties\nA county comparison that shows estimates and uncertainty together.\n\n\n\n\n\nVisualizing Champlain College’s Collaborative Publication Output\nA Gephi-created social network graph showing Champlain College-affiliated co-authors."
   },
   {
     "objectID": "projects/summers-tale.html",
@@ -130,6 +130,6 @@
     "href": "projects/uninsured-new-england.html",
     "title": "Uninsured in New England",
     "section": "",
-    "text": "Portion of a map of a choropleth map of far northern New England.\n\n\nThis layout depicts two maps showcasing the percentage of people uninsured within two household income brackets: $25,000-$49,999 and over $100,000, according to 2016 Census data. I imagined that this layout was being used by a Chittenden County, Vermont news organization, which informed some naming, labeling, and symbology choices. Through a diverging color palette with a break at 5.29% (the overall uninsured rate for Vermont in the Census data), this view draws emphasis to counties with unusually low or high rates of uninsurance in the income bracket.\nI created this map layout in ArcGIS Pro as part of an assignment in Penn State’s GEOG 486 class in Fall 2026.\n\n\n\nChoropleth maps comparing the uninsurance rates in New England in 25K-49K income households (higher rates) vs. 100K+ income households (lower rates)."
+    "text": "Portion of a choropleth map of far northern New England.\n\n\nThis layout depicts two maps showcasing the percentage of people uninsured within two household income brackets: $25,000-$49,999 and $100,000 and more, according to 2016 American Community Survey five-year estimates. I imagined that this layout was being used by a Chittenden County, Vermont news organization, which informed some naming, labeling, and symbology choices. Through a diverging color palette with a break at 5.29% (the overall uninsured rate for Vermont in the Census data), this view draws emphasis to counties with unusually low or high rates of uninsurance in the income bracket.\nI created this map layout in ArcGIS Pro as part of an assignment in Penn State’s GEOG 486 class in Fall 2026.\n\n\n\nChoropleth maps comparing the uninsurance rates in New England in 25K-49K income households (higher rates) vs. 100K+ income households (lower rates)."
   }
 ]
